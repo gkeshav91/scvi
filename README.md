@@ -1,9 +1,3 @@
-Here is a professional, structured `README.md` tailored to your project. I have organized it to highlight the migration from TensorFlow to PyTorch and showcase your specific results on the CORTEX dataset.
-
-**Note:** For the images to display correctly on GitHub, you should ensure the two PNG files are inside a folder named `data` (or similar) in your repository, matching the relative paths used below.
-
------
-
 # scVI-PyTorch: Modern Implementation from Scratch
 
 This repository contains a complete re-implementation of the **Single-cell Variational Inference (scVI)** model using **PyTorch**.
@@ -52,12 +46,12 @@ Evaluated on the latent representation ($z$) using K-Means:
 #### 1\. Latent Space Projection (t-SNE)
 
 The latent space shows distinct separation of the 7 cell types.
-![t-SNE Plot](/workspace/projects/scvi/data/tsne_plot.png)
+![t-SNE Plot](tsne_plot.png)
 
 #### 2\. Differential Expression (Bayes Factors)
 
 Below is the distribution of Bayes Factors for differential expression analysis between two clusters (Oligodendrocytes vs Pyramidal CA1). The model successfully identifies marker genes (statistically significant BF \> 3 or \< -3).
-![DE Plot](/workspace/projects/scvi/data/DE_plot.png)
+![DE Plot](DE_plot.png)
 
 ## References
 
